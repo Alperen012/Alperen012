@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/Alperen012"><img src="https://img.shields.io/badge/GitHub-Alperen012-181717?style=for-the-badge&logo=github" /></a>
-  <a href="https://inkedin.com/in/alperen-söylen-aba09a251"><img src="https://img.shields.io/badge/LinkedIn-Alperen%20S%C3%B6ylen-0A66C2?style=for-the-badge&logo=linkedin" /></a>
+  <a href="https://linkedin.com/in/alperen-söylen-aba09a251"><img src="https://img.shields.io/badge/LinkedIn-Alperen%20S%C3%B6ylen-0A66C2?style=for-the-badge&logo=linkedin" /></a>
   <a href="mailto:alperensoylen@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <img src="https://komarev.com/ghpvc/?username=Alperen012&style=for-the-badge&color=22D3EE" alt="Profile visitors" />
 </p>
@@ -13,7 +13,7 @@
 
 ## 🔎 Snapshot
 
-- 🎓 4rd year Computer Engineering student at **Gebze Technical University**
+- 🎓 4th year Computer Engineering student at **Gebze Technical University**
 - 🚁 Building software for **autonomous UAV** systems and **computer vision**
 - 💼 **.NET Developer Intern @ IWROBOTIX**
 - 🌱 Currently leveling up in **Deep Learning**, **LLM optimization**, and **MLOps mindset**
@@ -70,18 +70,13 @@
 
 ## 🚀 Highlight Projects
 
-> Project metrics below are placeholders. Replace them with your real outcomes.
->
+- [**Racing Gym**](https://github.com/Alperen012/Reinforcement_learning_car) — watch RL agents learn to race in your browser; a readable Gymnasium environment ([live demo](https://alperen012.github.io/Reinforcement_learning_car/web/))
 - [**TurboQuant**](https://github.com/Alperen012/TurboQuant) — KV-cache compression layer for `llama.cpp` with custom CUDA kernels
-  ↳ **Result/Metrics:** _[add latency, throughput, memory gain]_  
+- [**PocketDetect**](https://github.com/Alperen012/pocketdetect) — offline on-device object detection with your own YOLO TFLite models (Flutter, Android)
+- [**kaggriculture-agent**](https://github.com/Alperen012/kaggriculture-agent) — autonomous agent for the Kaggle Kaggriculture simulation
 - [**GTU-GOLGE_Yolov8_Training**](https://github.com/Alperen012/GTU-GOLGE_Yolov8_Training) — YOLOv8 training experiments for UAV vision tasks
-  ↳ **Result/Metrics:** _[add mAP, precision/recall, FPS]_  
 - [**MqttCommunication**](https://github.com/Alperen012/MqttCommunication) — MQTT communication implementation in Python
-  ↳ **Result/Metrics:** _[add message latency, stability, number of test scenarios]_  
-- [**Learn_pytorch**](https://github.com/Alperen012/Learn_pytorch) — PyTorch learning notes and experiments
-  ↳ **Result/Metrics:** _[add number of completed projects/experiments]_  
 - [**LeetCode-Solutions**](https://github.com/Alperen012/LeetCode-Solutions) — Algorithmic problem-solving archive
-  ↳ **Result/Metrics:** _[add problem count, difficulty distribution, streak]_  
 
 ---
 
@@ -95,9 +90,7 @@
 
 ## 📬 Connect
 
-> Replace these placeholders with your real contact links.
->
 - 📧 **Email (Personal):** `alperensoylen@gmail.com`
 - 🎓 **Email (Academic):** `a.soylen2022@gtu.edu.tr`
-- 💼 **LinkedIn:** `inkedin.com/in/alperen-söylen-aba09a251`
+- 💼 **LinkedIn:** [linkedin.com/in/alperen-söylen-aba09a251](https://linkedin.com/in/alperen-söylen-aba09a251)
 - 🧑‍💻 **GitHub:** `github.com/Alperen012`
